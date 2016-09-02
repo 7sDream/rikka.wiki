@@ -1,1 +1,7 @@
-Welcome to the rikka wiki!
+# 欢迎来到 Rikka 的维基页面。
+
+## 部署教程
+
+- [DaoCloud 部署教程](https://github.com/7sDream/rikka/wiki/%E5%9C%A8-DaoCloud-%E4%B8%8A%E5%85%8D%E8%B4%B9%E9%83%A8%E7%BD%B2-Rikka)
+
+欢迎协助编辑。
