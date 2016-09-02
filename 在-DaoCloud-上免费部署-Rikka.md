@@ -12,15 +12,15 @@
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-046448248)
 
-点击 Volume 按钮，然后在新页面里点 「创建 Volume」 按钮。
+点击 「Volume」 图标，然后在新页面里点 「创建 Volume」 按钮。
 
-Volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认就好。
+volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认就好。
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-464396832)
 
 ## 选择镜像
 
-创建完 Volume 之后点击左边的应用列表图标：
+创建完 volume 之后点击左边的应用列表图标：
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-900723455)
 
@@ -40,7 +40,7 @@ Volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 
 ## 部署应用
 
-应用名随便起，我这里写的是 `rikka-demo`。运行环境选 1x-128M。数据中心默认，然后点「基础设置」按钮转到下一页。
+应用名随便起，我这里写的是 `rikka-demo`。运行环境选 `1x-128M`。数据中心默认，然后点「基础设置」按钮转到下一页。
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-842496675)
 
