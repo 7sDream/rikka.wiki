@@ -34,7 +34,7 @@ Volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 
 点击 「部署」按钮，然后点击「版本」选项卡：
 
-![](http://7sdream-rikka-demo.daoapp.io/view/2016-09-02-355780436)
+![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-355780436)
 
 点击 「latest」版本右边的绿色播放按钮，开始部署。
 
