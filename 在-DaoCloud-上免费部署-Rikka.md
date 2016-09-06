@@ -46,6 +46,10 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 
 根据上图，先点击之前创建的 Volume，然后输入挂载地址 `/go/src/github.com/7sDream/rikka/files`， 点击确定。
 
+```text
+注意：现在挂载地址请填 `/data` 不要填上面的了。
+```
+
 然后点击高级设置转到下一页。
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-099108262)
@@ -55,6 +59,10 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 容器个数只能一个，我们的算力就剩 `1x` 了。
 
 启动命令里填 `-pwd yourpassword` 我这里密码用的是 `rikka`，你根据自己的想法设置就好。
+
+```text
+注意：启动命令现在请换填 `-dir /data -pwd yourpassword`。
+```
 
 最后点击「立即部署」按钮
 
@@ -75,6 +83,10 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 等看到下面这样 `Rikka started` 的日志就说明已经创建成功了：
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-952704647)
+
+```text
+注意：因为版本原因，你看到的日志可能和上面的不一样，但是只要最后不是 `Fatal` 的 log 基本就是启动成功了。
+```
 
 接下来访问页面上方给你的访问地址，比如我这里是 `http://7sdream-rikka-demo.daoapp.io` 测试一下就可以了。
 
