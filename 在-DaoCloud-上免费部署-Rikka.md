@@ -47,7 +47,7 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 根据上图，先点击之前创建的 Volume，然后输入挂载地址 `/go/src/github.com/7sDream/rikka/files`， 点击确定。
 
 ```text
-注意：现在挂载地址请填 `/data` 不要填上面的了。
+注意：现在挂载地址请填 /data 不要填上面的了。
 ```
 
 然后点击高级设置转到下一页。
@@ -61,7 +61,7 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 启动命令里填 `-pwd yourpassword` 我这里密码用的是 `rikka`，你根据自己的想法设置就好。
 
 ```text
-注意：启动命令现在请换填 `-dir /data -pwd yourpassword`。
+注意：启动命令现在请换填 -dir /data -pwd yourpassword
 ```
 
 最后点击「立即部署」按钮
