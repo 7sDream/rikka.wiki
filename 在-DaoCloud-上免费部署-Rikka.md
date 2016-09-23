@@ -26,17 +26,17 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 
 之后点击「创建应用」按钮来到镜像仓库页面：
 
-![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-424052306)
+![](http://ww2.sinaimg.cn/large/88e401f0jw1f83lb1vswhj20zb0j0tb2.jpg)
 
 点击「DockerHub 镜像」，搜索 `rikka`:
 
-![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-076756873)
+![](http://ww2.sinaimg.cn/large/88e401f0jw1f83lbo0a4uj20z4090mxw.jpg)
 
-点击 「部署」按钮，然后点击「版本」选项卡：
+点击镜像名，然后点击「版本」选项卡：
 
-![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-355780436)
+![](http://ww3.sinaimg.cn/large/88e401f0jw1f83lc2c7tlj20y50hiwgh.jpg)
 
-点击 「latest」版本右边的绿色播放按钮，开始部署。
+点击最新版本右边的部署按钮，开始部署。
 
 ## 部署应用
 
