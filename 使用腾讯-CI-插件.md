@@ -20,4 +20,8 @@ CI 空间的创建点[这里](https://www.qcloud.com/product/ci.html)，名称�
 
 如果想要设定传到 Bucket 里的某个文件夹的话，可以用 `-bpath <path>` 参数设定。比如 `-bpath rikka/multilevel`，图像就会储存在 `rikka/multilevel/filename.png` 这样的地方。
 
+## 注意事项
+
+CI 是没有文件管理功能的，要注意，上传上去之后在控制面板里是看不到的……也没有列出所有文件之类的 API。所以上传上去就是永久的咯……要删也比较麻烦我就不写了……
+
 （PS：没 Demo，没赞助养不起这么多 Demo……
