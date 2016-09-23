@@ -91,7 +91,3 @@ volume 名称随便，我这里用 `rikkafiles`。容量选 10G，其他默认�
 接下来访问页面上方给你的访问地址，比如我这里是 `http://7sdream-rikka-demo.daoapp.io` 测试一下就可以了。
 
 ![](http://7sdream-rikka-demo.daoapp.io/files/2016-09-02-544100677)
-
----
-
-PS：本文所有图片均由 Rikka 储存。
