@@ -52,6 +52,10 @@ CDN 加速一定要打开。
 
 如果想要设定传到 Bucket 里的某个文件夹的话，可以用 `-bpath <path>` 参数设定。比如 `-bpath rikka/multilevel`，图像就会储存在 `rikka/multilevel/filename.png` 这样的地方。不过注意，如果你设置了 `-bpath`，那么你一定要在 COS 里先建好所需的文件夹，要不然会出错。
 
+## 注意事项
+
+请一定要看 [TC-COS 文档里的注意事项](https://github.com/7sDream/rikka/blob/master/plugins/tencent/cos/README.zh.md#注意事项)一节。
+
 ## 结尾
 
 然后和[在 DaoCloud 上免费部署 Rikka](https://github.com/7sDream/rikka/wiki/%E5%9C%A8-DaoCloud-%E4%B8%8A%E5%85%8D%E8%B4%B9%E9%83%A8%E7%BD%B2-Rikka)中的步骤一样，部署成功之后访问并上传一张图片测试即可。
