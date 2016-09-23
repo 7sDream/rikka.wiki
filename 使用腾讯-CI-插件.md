@@ -1,4 +1,4 @@
-主要步骤和[使用腾讯 CI 插件](https://github.com/7sDream/rikka/wiki/%E4%BD%BF%E7%94%A8%E8%85%BE%E8%AE%AF-COS-%E6%8F%92%E4%BB%B6)中的步骤类似，请先看此文档。
+主要步骤和[使用腾讯 COS 插件](https://github.com/7sDream/rikka/wiki/%E4%BD%BF%E7%94%A8%E8%85%BE%E8%AE%AF-COS-%E6%8F%92%E4%BB%B6)中的步骤类似，请先看此文档。
 
 不同之处请往下看：
 
@@ -10,7 +10,7 @@ CI 空间的创建点[这里](https://www.qcloud.com/product/ci.html)，名称�
 
 ## 设置环境变量
 
-和[使用腾讯 CI 插件](https://github.com/7sDream/rikka/wiki/%E4%BD%BF%E7%94%A8%E8%85%BE%E8%AE%AF-COS-%E6%8F%92%E4%BB%B6)中的步骤一模一样。
+和[使用腾讯 COS 插件](https://github.com/7sDream/rikka/wiki/%E4%BD%BF%E7%94%A8%E8%85%BE%E8%AE%AF-COS-%E6%8F%92%E4%BB%B6)中的步骤一模一样。
 
 ## 设置启动参数
 
